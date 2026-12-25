@@ -1,0 +1,21 @@
+model:
+  model: models/Qwen3.5-0.8B
+  query_tokens: 8
+  target_groups: [32, 64, 128]
+  embedding_dim: 128
+  max_visual_tokens: 1024
+
+training:
+  dataset: data/train
+  expected_negatives: 1
+  output: outputs/remco_224_0.8b
+  epochs: 2
+  batch_size: 20
+  gradient_accumulation_steps: 1
+  learning_rate: 5.0e-5
+  weight_decay: 0
+  warmup_ratio: 0.025
+  temperature: 0.03
+  max_grad_norm: 1
+  seed: 42
+  save_every: 500

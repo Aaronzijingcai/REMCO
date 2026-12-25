@@ -1,0 +1,30 @@
+{
+  "v1": {
+    "vidore/arxivqa_test_subsampled_beir": "4abc1ddbb7247b6bb1447227923c0b9ebef5dd49",
+    "vidore/docvqa_test_subsampled_beir": "b4f7c5806d1f300e239aa21f4bac118768db4d5e",
+    "vidore/infovqa_test_subsampled_beir": "d83d5be7ff1ceaa340e6cd5d2d2c4129c707243c",
+    "vidore/tabfquad_test_subsampled_beir": "c5877d59099ff47b7f57e5d0dc6ad61b583daa39",
+    "vidore/tatdqa_test_beir": "c5929466ea37cdbf1774c86ba771fa58189ae5cc",
+    "vidore/shiftproject_test_beir": "dab283ac41a79c883d3ff01fe37bd82900e05816",
+    "vidore/syntheticDocQA_artificial_intelligence_test_beir": "ab559444f12dc0fb394f0bf77fd9629d5f35122b",
+    "vidore/syntheticDocQA_energy_test_beir": "54349018df04bd27b72d0cff1970ff9d46aca200",
+    "vidore/syntheticDocQA_government_reports_test_beir": "85d2c3e3425e97e169278b3943259a827f139c11",
+    "vidore/syntheticDocQA_healthcare_industry_test_beir": "e787e3b7684f05400af9b50e5fb9ac89c70291a5"
+  },
+  "v2": {
+    "vidore/esg_reports_v2": "87538b12b20b67a2b4326638921301f87f0cbaf0",
+    "vidore/biomedical_lectures_v2": "c4754665734e38742b191f0c28d504e8558d0462",
+    "vidore/economics_reports_v2": "76fe40166ba07b1bf50457f5c6057cacdd045f10",
+    "vidore/esg_reports_human_labeled_v2": "5a338c329bf1608ac46ac2808060d44bcd92d521"
+  },
+  "v3": {
+    "vidore/vidore_v3_hr": "0cdf0979f2c5a0fd3e335e6373b9da48a9fe3bc3",
+    "vidore/vidore_v3_finance_en": "7f432c176d82e27546501ad8064a713ac3071809",
+    "vidore/vidore_v3_industrial": "e26c864724f5dd71a3d7d739272d95637764cee9",
+    "vidore/vidore_v3_pharmaceuticals": "3abd4aa8a9445fb5538a78a19ba50bd57bd22b5c",
+    "vidore/vidore_v3_computer_science": "d5cc75883d92e294f0c0fc2662551c9708a06ebc",
+    "vidore/vidore_v3_energy": "caec06d3c73434d635f710f93bcd898331c59f20",
+    "vidore/vidore_v3_physics": "a0de276f515acc044b72cae8de53a44bb5a8f1f5",
+    "vidore/vidore_v3_finance_fr": "1d808daa08032ffecdf62da151a7f7a8fe2bd0c9"
+  }
+}

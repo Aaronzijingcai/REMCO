@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remco-retrieval"
+version = "0.1.0"
+description = "Multi-resolution visual document retrieval with learnable target tokens"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  {name = "Zijing Cai"},
+  {name = "Yuzhe Wang"},
+  {name = "Fengbin Zhu"},
+  {name = "Wenjie Wang"},
+  {name = "Fuli Feng"},
+  {name = "Richang Hong"},
+  {name = "Meng Wang"},
+  {name = "Tat-Seng Chua"},
+]
+dependencies = [
+  "torch>=2.9,<2.10",
+  "torchvision>=0.24,<0.25",
+  "transformers>=5.2,<5.3",
+  "peft>=0.18,<0.19",
+  "Pillow>=10",
+  "pyarrow>=17",
+  "safetensors>=0.4",
+  "PyYAML>=6",
+  "huggingface-hub>=1.3,<2.0",
+]
+
+[project.optional-dependencies]
+fast = ["flash-linear-attention>=0.5,<0.6", "causal-conv1d>=1.5"]
+
+[project.scripts]
+remco-train = "remco.trainer:main"
+remco-evaluate = "remco.evaluation:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["remco*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
