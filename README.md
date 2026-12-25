@@ -4,12 +4,6 @@
 
 <h1 align="center">REMCO: Resolution-Level Matryoshka Supervision for Learnable Token Compression in Visual Document Retrieval</h1>
 
-<p align="center">
-  Zijing Cai<sup>*</sup>, Yuzhe Wang<sup>*</sup>, Fengbin Zhu<sup>†</sup>, Wenjie Wang, Fuli Feng,
-  Richang Hong, Meng Wang, Tat-Seng Chua<br>
-  <sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author
-</p>
-
 REMCO encodes a page at three resolutions and compresses it into a shared sequence of retrieval vectors.
 One trained model supports several index sizes by retaining different prefixes.
 
